@@ -1,0 +1,3 @@
+# Placement FAQ (Sample)
+
+This is fictional sample content, not official institute policy. Use official sources for decisions. Students may apply only to roles for which they meet the eligibility criteria shown on the listing. The placement portal is the source of truth for application status and interview schedules. Students should keep their email address and phone number current in their profile. For help with a portal issue, contact the placement office and include the job ID, a short description of the issue, and a screenshot with personal information removed. Do not share passwords or one-time verification codes.

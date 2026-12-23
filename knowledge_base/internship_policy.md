@@ -1,0 +1,3 @@
+# Internship Application Guide (Sample)
+
+This sample guide is fictional and is included only to demonstrate CampusPilot. Replace it with approved, public documents before real use. Students should check the official placement portal for current deadlines and eligibility. Summer internship applications are submitted through the placement portal when the application window is open. Each listing states its own eligibility requirements, role details, location, stipend, and deadline. Applicants should upload a current resume and complete all required profile fields before applying. Late applications may not be considered. A student should contact the Training and Placement Cell for clarification about a specific listing.

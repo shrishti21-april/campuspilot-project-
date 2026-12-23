@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc"><title>CampusPilot — Knowledge Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" aria-label="CampusPilot home"><span class="brand-mark">C</span><span>campus<span class="brand-light">pilot</span><small>KNOWLEDGE ASSISTANT</small></span></a>
+    <button class="new-chat" id="newChat"><span>＋</span> New conversation</button>
+    <div class="side-label">YOUR WORKSPACE</div>
+    <button class="nav-item active"><span class="nav-icon">◈</span> Ask CampusPilot <span class="nav-dot"></span></button>
+    <a class="nav-item" href="/docs" target="_blank"><span class="nav-icon">⌘</span> API playground <span class="external">↗</span></a>
+    <div class="sidebar-bottom"><div class="status-card"><span class="status-orb"></span><div><strong id="serviceStatus">Connecting…</strong><small id="sourceCount">Checking knowledge base</small></div></div><div class="user-chip"><div class="avatar">CP</div><div><strong>CampusPilot</strong><small>Local workspace</small></div><span class="more">•••</span></div></div>
+  </aside>
+  <main class="main-panel">
+    <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button><div class="crumb"><span>Workspace</span><b>/</b><strong>Ask CampusPilot</strong></div><div class="top-actions"><span class="local-pill"><i></i> Running locally</span><a href="/docs" class="docs-link" target="_blank">API docs <span>↗</span></a></div></header>
+    <section class="content" id="content">
+      <div class="welcome" id="welcome">
+        <div class="eyebrow"><span class="sparkle">✳</span> YOUR CAMPUS KNOWLEDGE, CONNECTED</div>
+        <h1>Good questions.<br><span>Grounded answers.</span></h1>
+        <p class="intro">Ask about campus and placements. CampusPilot searches your documents and shows you exactly where each answer comes from.</p>
+        <div class="suggestion-heading">GET STARTED WITH A QUESTION</div>
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Where do students submit internship applications?"><span class="suggestion-icon indigo">↗</span><span><strong>Internship applications</strong><small>Where and how to apply</small></span><b>→</b></button>
+          <button class="suggestion" data-prompt="What information should I include when asking for portal help?"><span class="suggestion-icon amber">✳</span><span><strong>Get portal support</strong><small>What details to share</small></span><b>→</b></button>
+          <button class="suggestion" data-prompt="What should I know about eligibility for a placement role?"><span class="suggestion-icon mint">◉</span><span><strong>Role eligibility</strong><small>Understand listing criteria</small></span><b>→</b></button>
+          <button class="suggestion" data-prompt="What is the cafeteria menu today?"><span class="suggestion-icon rose">⌕</span><span><strong>Ask something else</strong><small>See how fallback works</small></span><b>→</b></button>
+        </div>
+      </div>
+      <div class="conversation" id="conversation" aria-live="polite"></div>
+      <div class="composer-wrap"><div class="composer-tools"><label for="method">RETRIEVAL</label><div class="select-wrap"><span class="mode-dot"></span><select id="method" aria-label="Retrieval method"><option value="hybrid" selected>Hybrid · recommended</option><option value="semantic">Semantic · meaning-based</option><option value="lexical">Lexical · keyword-based</option></select><span class="select-caret">⌄</span></div><span class="secure-note"><span>✳</span> Answers cite your knowledge base</span></div><form class="composer" id="askForm"><textarea id="question" rows="1" placeholder="Ask a question about campus or placements…" maxlength="1000" aria-label="Your question"></textarea><div class="composer-foot"><span><kbd>Enter</kbd> to send <span class="desktop-only">· <kbd>Shift + Enter</kbd> for a new line</span></span><button class="send-button" id="sendButton" type="submit"><span>Ask</span><b>↑</b></button></div></form><div class="disclaimer">CampusPilot answers from the documents it can access. Always verify important information with official sources.</div></div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/static/app.js"></script>
+</body></html>
